@@ -1,0 +1,9 @@
+# Key Features
+1. Auf Runden basierendes Kampfsystem
+2. Verschiedene Klassen
+3. Skill-system
+4. Inventar und viele ausrüstbare Gegenstände
+5. Magie und Physische Attacken
+6. Locales kooperatives Gameplay
+7. Weltengenerierung durch "binary space partitioning"
+8. Statische Räume/Welten mit Rätseln
