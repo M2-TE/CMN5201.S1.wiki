@@ -1,4 +1,4 @@
-# The Team
+# Das Team
 ***
 Das Team besteht aus:
 1. Jan Kuhlmann
