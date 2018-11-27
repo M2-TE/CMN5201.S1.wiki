@@ -1,7 +1,7 @@
 # Key Features
 1. Auf Runden basierendes Kampfsystem
 2. Verschiedene Klassen
-3. Skill-system
+3. Skill- und Levelsystem
 4. Inventar und viele ausrüstbare Gegenstände
 5. Magie und Physische Attacken
 6. Locales kooperatives Gameplay
