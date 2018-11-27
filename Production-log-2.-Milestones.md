@@ -1,3 +1,3 @@
-# 2. Meilensteine
+# Meilensteine
 ***
 Hier werden Meilensteine rein geschrieben
