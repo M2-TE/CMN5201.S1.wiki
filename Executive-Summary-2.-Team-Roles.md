@@ -1,4 +1,4 @@
-# Team Roles
+# Team roles
 ### Jan K.:
 - Lead Programmierer
 > weitere Information kommt noch / more information is on the way
