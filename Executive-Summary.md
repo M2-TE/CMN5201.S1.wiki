@@ -2,13 +2,13 @@
 ***
 ## Inhalt
 1. [Mission Statement](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-1.-Mission-Statement)
-2. Team Rollen
-3. Entwicklungsrisiken und Backup-Pläne
-4. High Concept
-5. Key Features
-6. Vergleichbare Produkte
-7. Gameplay-Muster und Genre
-8. Thema und Kunststil
-9. Zielplattform und Zielgruppe
-10. Grundlegende Steuerelemente
+2. [Team Rollen](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-2.-Team-Roles)
+3. [Entwicklungsrisiken und Backup-Pläne](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-3.-Development-Risks-And-Backup-Plans)
+4. [High Concept](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-4.-High-Concept)
+5. [Key Features](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-5.-Key-Features)
+6. [Vergleichbare Produkte](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-6.-Comparative-Products)
+7. [Gameplay-Muster und Genre](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-7.-Gameplay-Patterns-And-Genre)
+8. [Thema und Kunststil]
+9. [Zielplattform und Zielgruppe]
+10. [Grundlegende Steuerelemente]
 ***
