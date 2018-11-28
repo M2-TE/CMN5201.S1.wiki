@@ -1,7 +1,7 @@
 # Executive Summary - < name of project >
 ***
 ## Inhalt
-1. Missions Statement
+1. [Mission Statement](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-1.-Mission-Statement)
 2. Team Rollen
 3. Entwicklungsrisiken und Backup-Pläne
 4. High Concept
