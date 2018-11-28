@@ -7,8 +7,7 @@
 4. [High Concept](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-4.-High-Concept)
 5. [Key Features](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-5.-Key-Features)
 6. [Vergleichbare Produkte](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-6.-Comparative-Products)
-7. [Gameplay-Muster und Genre](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-7.-Gameplay-Patterns-And-Genre)
-8. [Thema und Kunststil]
-9. [Zielplattform und Zielgruppe]
-10. [Grundlegende Steuerelemente]
+7. [Gameplay-Muster, Thema, Artstil und Genre](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-7.-Gameplay-Patterns,-Locale,-Art-Style-And-Genre)
+8. [Zielplattform und Zielgruppe](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-8.-Target-Platform-And-Audience)
+9. [Grundlegende Steuerelemente](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-9.-Basic-Controls)
 ***
