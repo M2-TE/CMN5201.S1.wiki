@@ -14,3 +14,5 @@
 > weitere Information kommt noch / more information is on the way
 
 ***
+[Previous](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-1.-Mission-Statement)
+[Next](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-3.-Development-Risks-And-Backup-Plans)
