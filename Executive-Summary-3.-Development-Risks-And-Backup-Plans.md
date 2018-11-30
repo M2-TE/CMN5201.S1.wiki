@@ -8,3 +8,6 @@ Dort haben wir außerdem die Möglichkeit eine Menge Feedback zu erhalten, mit d
 Es wird uns auch nicht an Ideen oder Konzepten fehlen, eher im Gegenteil. Es ist wahrscheinlicher, dass wir uns zu viel vornehmen, aber durch unsere Trennung in absolut nötige Elemente und Features in Verbindung mit unserem Zeitmanagement verhindert ein unvollständiges Projekt am Termin des Release.
 
 Generell hilft uns unsere Erfahrungen im Team und mit Aufgaben ähnlicher Vorgaben enorm bei diesem und auch folgenden Projekten und minimiert das Risiko auf ein minimum.
+
+[Previous](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-2.-Team-Roles)
+[Next](https://github.com/Model2TypeE/CMN5201.S1/wiki/Executive-Summary-4.-High-Concept)
