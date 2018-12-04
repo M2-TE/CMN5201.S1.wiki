@@ -22,9 +22,9 @@ Fertig:
 1. Speicherungssystem
 2. Executive Summary
 3. Asset & Referenz-Management
-4. Character controller
-5. Character Setups
-6. Github Management
+4. Character controller und setups
+5. Combat (Prototyp)
+6. Github Management (Wiki, Projekts & Issues)
 
 In arbeit:
 * Combat (Gameplay)
