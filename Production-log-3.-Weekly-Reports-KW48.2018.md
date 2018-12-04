@@ -14,10 +14,13 @@ Jan hat mit der Programmierung eines Prototypen für das Kampfsystem, sowie des 
 
 ### Character Controller Prototyp:
 ![Character controller prototype](https://cdn.discordapp.com/attachments/405778543767846937/519250182890717214/Capture.PNG)
+
 <p align="center">
- <img align = "left" src="https://cdn.discordapp.com/attachments/405778543767846937/519576132329275403/Gunwoman_Prototype_04.12.18.gif">
- <img align = "left" src="https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif">
- <img align="left" src="https://cdn.discordapp.com/attachments/405778543767846937/519576153103663104/Knight_Prototype_04.12.18.gif">
+ <img align = "left" width ="200" src="https://cdn.discordapp.com/attachments/405778543767846937/519576132329275403/Gunwoman_Prototype_04.12.18.gif">
+
+ <img align = "left" width ="200" src="https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif">
+
+ <img align="left" width ="200" src="https://cdn.discordapp.com/attachments/405778543767846937/519576153103663104/Knight_Prototype_04.12.18.gif">
 <p/>
 
 
