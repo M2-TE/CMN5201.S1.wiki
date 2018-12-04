@@ -9,11 +9,11 @@ Es wurden erste Vorbereitungen und Informationszusammenstellung für die kommend
 
 Jan hat mit der Programmierung eines Prototypen für das Kampfsystem, sowie des Character Controllers begonnen und zum Ende der Woche beides beendet. Zusätzlich hat er sich um das Management von Assets und Referenzen, sowie um die Grundlagen eines Speicherungssystems gekümmert.
 
-# Combat Prototyp:
+## Combat Prototyp:
 ![Combat prototype](https://cdn.discordapp.com/attachments/405778543767846937/517460699614543882/Capture.PNG)
 
-# Character Controller Prototyp:
-![Character controller prototype](https://media.discordapp.net/attachments/405778543767846937/519250182890717214/Capture.PNG)
+## Character Controller Prototyp:
+![Character controller prototype](https://cdn.discordapp.com/attachments/405778543767846937/519250182890717214/Capture.PNG)
 
 Yannick hat angefangen sich um die Tools in Github zu kümmern, die dem Team einige Arbeit bei dem Projekt abnehmen sollen und es überschaubar zu halten. Bei den Tools handelt es sich um die Issues in Kombination mit den Projekt-Tool mit Meilensteinen und Labels, die bereits, wie erwähnt entsprechend befüllt wurden. Außerdem wurde ein Wiki angelegt, in dem bereits dieses Produktionstagebuch erstellt wurde.
 
