@@ -3,7 +3,6 @@
 
 ![DeadCells by GamesPlanet.com](https://gpstatic.com/acache/32/30/1/de/s5-e2fe4aad8552fc6af3a672292697dfb4.jpg)
 
-![DeadCells](https://user-images.githubusercontent.com/33430355/49457987-2fbc1d00-f7ec-11e8-886c-9303e92f3808.jpg)
 > mehr Information am Kommen / further information coming soon
 
 ## Darkest Dungeon
