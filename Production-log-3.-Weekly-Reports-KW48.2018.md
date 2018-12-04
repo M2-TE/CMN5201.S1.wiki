@@ -14,7 +14,7 @@ Jan hat mit der Programmierung eines Prototypen für das Kampfsystem, sowie des 
 
 ### Character Controller Prototyp:
 ![Character controller prototype](https://cdn.discordapp.com/attachments/405778543767846937/519250182890717214/Capture.PNG)
-![Gunwomen prototype](https://cdn.discordapp.com/attachments/405778543767846937/519569403369750538/Gunwomen_Prototype_04.12.18.gif)
+![Gunwomen prototype](https://cdn.discordapp.com/attachments/405778543767846937/519569403369750538/Gunwomen_Prototype_04.12.18.gif) ![Mage prototype](https://cdn.discordapp.com/attachments/405778543767846937/519573521719099394/Mage_Prototype_04.12.18.gif) ![Knight Prototype](https://cdn.discordapp.com/attachments/405778543767846937/519574228706656295/Knight_Prototype_04.12.18.gif)
 
 Yannick hat angefangen sich um die [Tools](https://github.com/Model2TypeE/CMN5201.S1/projects/1) in Github zu kümmern, die dem Team einige Arbeit bei dem Projekt abnehmen sollen und es überschaubar zu halten. Bei den Tools handelt es sich um die Issues in Kombination mit den Projekt-Tool mit Meilensteinen und Labels, die bereits, wie erwähnt entsprechend befüllt wurden. Außerdem wurde ein Wiki angelegt, in dem bereits dieses Produktionstagebuch erstellt wurde.
 
