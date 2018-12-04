@@ -18,6 +18,10 @@ Jan hat mit der Programmierung eines Prototypen für das Kampfsystem, sowie des 
 <img align = "left" width ="300" src="https://cdn.discordapp.com/attachments/405778543767846937/519576132329275403/Gunwoman_Prototype_04.12.18.gif">
 <img align = "left" width ="300" src="https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif">
 <img align="left" width ="300" src="https://cdn.discordapp.com/attachments/405778543767846937/519576153103663104/Knight_Prototype_04.12.18.gif">
+```
+CODE
+```
+---
 
 Yannick hat angefangen sich um die [Tools](https://github.com/Model2TypeE/CMN5201.S1/projects/1) in Github zu kümmern, die dem Team einige Arbeit bei dem Projekt abnehmen sollen und es überschaubar zu halten. Bei den Tools handelt es sich um die Issues in Kombination mit den Projekt-Tool mit Meilensteinen und Labels, die bereits, wie erwähnt entsprechend befüllt wurden. Außerdem wurde ein Wiki angelegt, in dem bereits dieses Produktionstagebuch erstellt wurde.
 
