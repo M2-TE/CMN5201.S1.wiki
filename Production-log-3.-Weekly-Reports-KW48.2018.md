@@ -8,7 +8,7 @@ Das Team hat in Zusammenarbeit erste ToDos erstellt und eine Reihe von [issues](
 Es wurden erste Vorbereitungen und Informationszusammenstellung für die kommende Pitchpräsentation getätigt.
 
 Jan hat mit der Programmierung eines Prototypen für das Kampfsystem, sowie des Character Controllers begonnen und zum Ende der Woche beides beendet. Zusätzlich hat er sich um das Management von Assets und Referenzen, sowie um die Grundlagen eines Speicherungssystems gekümmert.
-
+---
 ### Combat Prototyp:
 ![Combat prototype](https://cdn.discordapp.com/attachments/405778543767846937/517460699614543882/Capture.PNG)
 
