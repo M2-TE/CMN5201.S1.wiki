@@ -1,7 +1,7 @@
 # Über das Spiel
 ***
 ## Inhalt
-* [Handlung]
-* [Die Welt]
-* [Fähigkeiten]
-* [Charaktere]
+1. [Handlung]
+2. [Die Welt]
+3. [Fähigkeiten]
+4. [Charaktere]
