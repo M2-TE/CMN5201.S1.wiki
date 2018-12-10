@@ -37,11 +37,11 @@ In Arbeit:
 
 * User Interface
 * Charakter Umfärbung
-* Animation Setups
 * Charakter Design
+* Animation Setups
+* Raumtexturen erstellen
 * Github Management (Wiki)
 * Executive Summary (Zielgruppenanalyse)
-* Raumtexturen erstellen
 
 ***
 [Previous](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW48.2018)
