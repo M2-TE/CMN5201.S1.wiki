@@ -1,4 +1,4 @@
-# Characters
+# The Characters
 * **[The Mage](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-mage)**
 * **[The Knight](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-knight)**
 * **[The Bounty Hunter](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-bounty-hunter)**
