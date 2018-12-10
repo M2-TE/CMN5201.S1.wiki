@@ -7,7 +7,7 @@
 * **[The Golem](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-golem)**
 ***
 
-## The Mage
+## **The Mage**
 The mage can perform powerful magic, to attack it's foes, as well as buffing himself.
 There are many different abilities that can define the main strength of the mage.
 There are three main flavors for the mage's abilities, that define what type of mage you are.
@@ -47,16 +47,16 @@ There are three main flavors for the mage's abilities, that define what type of 
 
 ![Mage Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif)
 ***
-## The Knight
+## **The Knight**
 
 ***
-## The Bounty Hunter
+## **The Bounty Hunter**
 
 ***
-## The Priest
+## **The Priest**
 
 ***
-## The Undead
+## **The Undead**
 
 ***
-## The Golem
+## **The Golem**
