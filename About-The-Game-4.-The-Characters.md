@@ -13,24 +13,24 @@ There are many different abilities that can define the main strength of the mage
 There are three main flavors for the mage's abilities, that define what type of mage you are.
 
 ### 1. The Shaman
-> The Shaman specializes in short to medium range damage dealing area of effect spells, but has low defense in return.
+> The Shaman specializes in short to medium range damage dealing area of effect spells, that can deal even more damage with his self strengthening abilities, but has low defense in return. Is very effective against a big groups of enemies.
 #### Class:
 * Damage-dealer
 #### Elements:
 * Void, Darkness, Fire
 #### Offence:
-* Area Of Effect Spells with short to medium range
+* Area Of Effect Spells with short to medium range, Self Strengthening Abilities
 #### Defense:
 * Light armor, with little resistance and low toughness
 
 ### 2. The Druid
-> The Druid specializes in long range damage dealing single target spells and short range single target debuffs, but has low defense in return.
+> The Druid specializes in long range damage dealing single target spells and medium range single target debuffs, but has low defense in return. He is good against very strong individual enemies.
 #### Class:
 * Damage-dealer
 #### Elements:
 * Earth, Water, Ice
 #### Offence:
-* Single Target Spells with medium to long range, Short Range Single Target Debuffs
+* Long Range Single Target Spells, Medium Range Single Target Debuffs
 #### Defense:
 * Light armor, with little resistance and low toughness
 
@@ -43,7 +43,7 @@ There are three main flavors for the mage's abilities, that define what type of 
 #### Offence:
 * Area Of Effect Debuffs with low to medium range
 #### Defense:
-* Light armor, with little resistance. Self-buff to gain resistance.
+* Light armor, with little resistance and Self-buff to gain toughness
 
 ![Mage Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif)
 ***
