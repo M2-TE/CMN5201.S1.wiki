@@ -6,14 +6,57 @@
 * **[The Undead](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-Characters#the-undead)**
 * **[The Golem](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-Characters#the-golem)**
 ***
-## The Mage
 
+## The Mage
+The mage can perform powerful magic, to attack it's foes, as well as buffing himself.
+There are many different abilities that can define the main strength of the mage.
+There are three main flavors for the mage's abilities, that define what type of mage you are.
+
+### 1. The Shaman
+> The Shaman specializes in short to medium range damage dealing area of effect spells, but has low defense in return.
+#### Class:
+* Damage-dealer
+#### Elements:
+* Void, Darkness, Fire
+#### Offence:
+* Area Of Effect Spells with short to medium range
+#### Defense:
+* Light armor, with little resistance and low toughness
+
+### 2. The Druid
+> The Druid specializes in long range damage dealing single target spells and short range single target debuffs, but has low defense in return.
+#### Class:
+* Damage-dealer
+#### Elements:
+* Earth, Water, Ice
+#### Offence:
+* Single Target Spells with medium to long range, Short Range Single Target Debuffs
+#### Defense:
+* Light armor, with little resistance and low toughness
+
+### 3. The Clairvoyant
+> The Clairvoyant specializes in short to medium range area of effect Debuffs and Self-buff abilities. He gets very little defense through his armor, but can endure a lot of damage through resistances gained through the self buffing. This type of enchanter might compensate for lacking a Tank in your combat team.
+#### Class:
+* Enchanter
+#### Elements:
+* Lightning, Light, Wind
+#### Offence:
+* Area Of Effect Debuffs with low to medium range
+#### Defense:
+* Light armor, with little resistance. Self-buff to gain resistance.
+
+![Mage Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif)
+***
 ## The Knight
 
+***
 ## The Bounty Hunter
 
+***
 ## The Priest
 
+***
 ## The Undead
 
+***
 ## The Golem
