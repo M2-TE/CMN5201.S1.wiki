@@ -14,7 +14,7 @@ Lasse hat angefangen sich um das Erstellen der statischen Räume zu kümmern. Da
 ![Erster Entwurf](https://cdn.discordapp.com/attachments/387585963947327489/520326227790397452/brickwall_01_test.png)
 ![Letzer Entwurf](https://cdn.discordapp.com/attachments/387585963947327489/520351580705521664/Screenshot_224.png)
 
-Yannick hat angefangen sich um die Icons und das User Interface im Combat zu kümmern. Außerdem hat er erste Versuche getätigt Charakteren andere Basisfarben zu verteilen. Das [Design dieser Charaktere] hat Yannick(https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters) ebenfalls angefangen zu erarbeiten. 
+Yannick hat angefangen sich um die Icons und das User Interface im Combat zu kümmern. Außerdem hat er erste Versuche getätigt Charakteren andere Basisfarben zu verteilen. Das [Design dieser Charaktere](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters) hat Yannick ebenfalls angefangen zu erarbeiten. 
 Auch arbeitet Er weiterhin am Github Wiki und am schreiben der wöchentlichen Berichte.
 
 ## User Interface Lebens-anzeige
