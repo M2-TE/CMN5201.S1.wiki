@@ -90,6 +90,7 @@ An Ability is classified as AOE, when more then one character is hit.
 The Opposite is the Single Target Ability, where only one character is hit at a time.
 
 ### 2. Reachable Range
+Yea this sounds dumb! But i couldn't find a better name for the very much needed Reachable Range indicators.
 Since there are four positions for enemies to be in, they can have a range from one, which is the nearest, to four which is the furthest. To classify we have three different terms that determin the reach of the abilities center.
 
 | Range Term    | Enemies in Reach |
