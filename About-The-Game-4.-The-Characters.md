@@ -152,10 +152,10 @@ There are three different types of the Markswoman, which purpose is dealing high
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Undead**
-The Undead not only has three different classes, but also three very different fighting styles. He has probably the most versatile classes of all the other characters.
+The Undead not only has three different classes, but also three very different fighting styles. He is probably the most versatile of all the other characters.
 
 ### 1. The Skelemancer
-The Skelemancer is a Multi-Class character, that can resurrect it's allies and enchant them, while debuffing the enemies with his staff.
+>The Skelemancer is a Multi-Class character, that can resurrect it's allies and enchant them, while debuffing the enemies with his staff.
 He has medium weighted armor, to soak up small amounts of damage.
 #### [Class][1]
 * Multi-Class (Healer and Enchanter)
@@ -169,7 +169,7 @@ He has medium weighted armor, to soak up small amounts of damage.
 * Slow
 
 ### 2. The Soul Archer
-The Soul Archer is a very high damage character with heavy armor, but uses some of his own life force to strengthen its attacks against enemies. He needs a healer in the group to prevent him from killing himself and cannot act as a tank for the same reason.
+>The Soul Archer is a very high damage character with heavy armor, but uses some of his own life force to strengthen its attacks against enemies. He needs a healer in the group to prevent him from killing himself and cannot act as a tank for the same reason.
 #### [Class][1]
 * Damage-dealer
 #### [Attack Types][2]
@@ -182,7 +182,7 @@ The Soul Archer is a very high damage character with heavy armor, but uses some 
 * Fast
 
 ### 3. The Skeleton
-The Skeleton is a melee undead swordsman or swordswomen (depends), that deals damage to the nearest enemy, and gains some life back in return. It has a medium weighted armor and a small shield that he can use to prevent some damage. He excels in long lasting fight due his sustain.
+>The Skeleton is a melee undead swordsman or swordswomen (depends), that deals damage to the nearest enemy, and gains some life back in return. It has a medium weighted armor and a small shield that he can use to prevent some damage. He excels in long lasting fight due his sustain.
 #### [Class][1]
 * Tank
 #### [Attack Types][2]
@@ -191,9 +191,52 @@ The Skeleton is a melee undead swordsman or swordswomen (depends), that deals da
 * Short Range Single Target Damage
 #### [Defense][4]
 * Medium weighted armor, and life gain through attacks, that makes him a target with high durability.
+#### [Speed][5]
+* Average
+
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Golem**
+The Golem is a very durable character with high health, but slow attacks. There are three types of Golems, that either act as a tank, healer or Enchanter.
+
+### 1. The Iron Giant
+>The Iron Giant is the most durable of all Golems and has the heaviest armor in the game, making him a great Tank for the team, since he can soak up huge amounts of damage. He can block attacks with his body to prevent his team from getting hit.
+#### [Class][1]
+* Tank
+#### [Attack Types][2]
+* Physical, Earth
+#### [Offence][3]
+* Short Range Single Target Low Damage
+#### [Defense][4]
+* Extremely Heavy Armor, that soaks up huge amounts of damage. Can redirect attacks to himself
+#### [Speed][5]
+* Extremely Slow
+
+### 2. The Divine Colossus
+>The Divine Colossus is the second most durable of all Golems, but sill has heavy armor. He is a Multi-Class character, that can act as a Tank, because of his self healing abilities, but also as a healer, since he can sacrifice some of his health to heal other party members. He is the only character, that cannot deal any damage to enemies.
+#### [Class][1]
+* Multi-Class (Tank and Healer)
+#### [Attack Types][2]
+* Light, Water
+#### [Offence][3]
+* Can't Attack
+#### [Defense][4]
+* Heavy Armor, self healing abilities and great Area Of Effect or Single Target healing by sacrificing it's own life
+#### [Speed][5]
+* Very Slow
+
+### 3. The Juggernaut
+> The Juggernaut is the least durable of the golems, but also deals the most damage. He is a Multi-Class character that can deal high damage but also debuff and stun enemies with his abilities. He has medium weighted armor and not as much life as the other golems.
+#### [Class][1]
+* Multi-Class (Damage-dealer and Enchanter)
+#### [Attack Types][2]
+* Physical, Ice, Void
+#### [Offence][3]
+* Single Target Medium Range Attacks, Single Target and Area Of Effect Debuffs,
+#### [Defense][4]
+* Medium weighted armor to prevent great amounts of damage, self enchanting to raise the armor even more
+#### [Speed]
+* Slow
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
