@@ -64,7 +64,6 @@ To classify each character on how much resistance they have compared to each oth
 ***
 ## Speed Values
 Just like the Defense Values, the Speed Values are displayed as a number in combat, but for classification we use seven different terms, so it's clear which classes are the fastest to strike. Speed is very important in this game, since the round based combat can have rounds without some characters if their speed is too low.
-> Sometimes we call the Speed Value the Initiative.
 
 | Speed Terms    |
 |----------------|
