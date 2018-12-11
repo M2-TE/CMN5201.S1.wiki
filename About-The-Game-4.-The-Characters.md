@@ -89,7 +89,7 @@ The Knight has a good mixture of durability and damage output in combat, but is 
 #### Attack Types:
 * Physical, Psychic
 #### Offence:
-* Long Range Single Target and or Short Range Area Of Effect Ability to debuff his enemies
+* Long Range Single Target and or Short Range Area Of Effect Ability to taunt his enemies
 #### Defense:
 * Heavy armor and shield that makes him very durable and endure a huge amount of damage
 #### Initiative:
