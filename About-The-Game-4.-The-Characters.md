@@ -2,7 +2,7 @@
 * **[The Mage](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-mage)**
 * **[The Knight](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-knight)**
 * **[The Markswoman](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-markswoman)**
-* **[The Priest](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-priest)**
+* **[The Clergyman](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-clergyman)**
 * **[The Undead](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-undead)**
 * **[The Golem](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-golem)**
 ***
@@ -147,7 +147,14 @@ There are three different types of the Markswoman, which purpose is dealing high
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
-## **The Priest**
+## **The Clergyman**
+BLA BLA BLA
+
+### 1. The Cleric
+
+### 2. The Priest
+
+### 3. The Bishop
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
