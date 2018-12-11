@@ -118,7 +118,7 @@ There are three different types of the Markswoman, which purpose is dealing high
 * Extremely Fast
 
 ### 2. The Sniper
-> The Sniper deals more damage to an enemy that is further away from her with average fast attacks. She has no armor to protect herself from damage, which makes her a very vulnerable target. She can use the element of lightning to make her bullets have a higher impact to inflict more damage to a target.
+> The Sniper deals more damage to an enemy that is further away from her with average fast attacks. She has no armor to protect herself from damage, which makes her a very vulnerable target. She can use the element of lightning to make her bullets have an higher impact to inflict more damage to a target.
 #### [Class][1]
 * Damage-dealer
 #### [Attack Types][2]
