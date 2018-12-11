@@ -52,6 +52,7 @@ There are three main types of ability concept, that define what type of magic th
 * Slow
 
 ![Mage Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif)
+
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Knight**
@@ -97,19 +98,24 @@ The Knight has a good mixture of durability and damage output in combat, but is 
 * Extremely Slow + First Strike
 
 ![Knight Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576153103663104/Knight_Prototype_04.12.18.gif)
+
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Markswoman**
 
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Priest**
 
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Undead**
 
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Golem**
 
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 
 [1]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Classes
 [2]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Attack-Types
