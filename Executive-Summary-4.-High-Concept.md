@@ -1,6 +1,4 @@
 # High Concept
-> noch nicht fertig / unfinished
-
 
 Kooperatives party-based dungeon-crawling mit Hindernissen. Das Team durch neue Ausrüstung und Charaktere verbessern und stärker werden.
 
