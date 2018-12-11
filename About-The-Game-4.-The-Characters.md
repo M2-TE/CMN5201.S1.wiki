@@ -235,7 +235,7 @@ The Golem is a very durable character with high health, but slow attacks. There 
 * Single Target Medium Range Attacks, Single Target and Area Of Effect Debuffs,
 #### [Defense][4]
 * Medium weighted armor to prevent great amounts of damage, self enchanting to raise the armor even more
-#### [Speed]
+#### [Speed][5]
 * Slow
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
