@@ -16,7 +16,7 @@ Each playable Character has a class, that define their main purpose in every com
 ### 3. Healer
 > The Healers job is similar to the Tanks, to keep everyone save, but he does it by restoring lost health of it's allies. Some might even resurrect team members in battle.
 ### 4. Enchanter
-> The Enchanter class can be divided in two different type of Enchanters. There is the offensive Enchanter and the defensive Enchanter. The offensives job is to debuff the enemies and make them weaker, while the defensives job is to buff allies to make them stronger.
+> The Enchanter class can be divided in two different types of Enchanters. There is the offensive Enchanter and the defensive Enchanter. The offensives job is to debuff the enemies and make them weaker, while the defensives job is to buff allies to make them stronger.
 ### 5. Multi-Class
 > Multi-Class Characters don't fit into one of the four other classes. They can fulfill more then one of the classes jobs and have abilities that fit in more then one class.
 ***
