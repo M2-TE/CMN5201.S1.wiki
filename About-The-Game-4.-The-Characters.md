@@ -152,7 +152,45 @@ There are three different types of the Markswoman, which purpose is dealing high
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Undead**
+The Undead not only has three different classes, but also three very different fighting styles. He has probably the most versatile classes of all the other characters.
 
+### 1. The Skelemancer
+The Skelemancer is a Multi-Class character, that can resurrect it's allies and enchant them, while debuffing the enemies with his staff.
+He has medium weighted armor, to soak up small amounts of damage.
+#### [Class][1]
+* Multi-Class (Healer and Enchanter)
+#### [Attack Types][2]
+* Psychic, Light, Darkness
+#### [Offence][3]
+* Medium Range Area Of Effect Abilities
+#### [Defense][4]
+* Medium weighted armor to prevent small amounts of damage, Single Target Ally Resurrection
+#### [Speed][5]
+* Slow
+
+### 2. The Soul Archer
+The Soul Archer is a very high damage character with heavy armor, but uses some of his own life force to strengthen its attacks against enemies. He needs a healer in the group to prevent him from killing himself and cannot act as a tank for the same reason.
+#### [Class][1]
+* Damage-dealer
+#### [Attack Types][2]
+* Physical, Poison, Darkness
+#### [Offence][3]
+* Long Ranged Single Target Attacks, with self infliction
+#### [Defense][4]
+* Heavy Armor, that prevents great amounts of damage (not from himself tho)
+#### [Speed][5]
+* Fast
+
+### 3. The Skeleton
+The Skeleton is a melee undead swordsman or swordswomen (depends), that deals damage to the nearest enemy, and gains some life back in return. It has a medium weighted armor and a small shield that he can use to prevent some damage. He excels in long lasting fight due his sustain.
+#### [Class][1]
+* Tank
+#### [Attack Types][2]
+* Physical, Darkness, Void
+#### [Offence][3]
+* Short Range Single Target Damage
+#### [Defense][4]
+* Medium weighted armor, and life gain through attacks, that makes him a target with high durability.
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Golem**
