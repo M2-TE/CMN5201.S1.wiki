@@ -56,7 +56,7 @@ There are three main types of ability concept, that define what type of magic th
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Knight**
-The Knight has a good mixture of durability and damage output in combat, but is very slow in his actions, because of his heavy armor. There are three different types of the knight, that define whether his abilities are for protecting himself and allies or deal short range damage.
+The Knight has a mixture of durability and damage output in his classes, but is very slow in his actions, because of his heavy armor. There are three different types of the knight, that define whether his abilities are for protecting himself and allies or deal short range damage.
 
 ## 1. The Paladin
 > The Paladin specializes in protecting himself and allies using his enchantments. He can also deal a small amount of damage with his sword. His armor is medium weighted, which makes him endure a good amount of damage. He can potentially act as a tank in the combat party.
@@ -102,6 +102,48 @@ The Knight has a good mixture of durability and damage output in combat, but is 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Markswoman**
+There are three different types of the Markswoman, which purpose is dealing high damage in fights. The downside is, that she got very little to no armor and can endure very little amounts of damage.
+
+### 1. The Bounty Hunter
+> The Bounty Hunter deals damage to a medium ranged enemy with very quick attacks. It has light armor to protect her from a very small amount of damage. She can use the element of wind to give herself some additional speed.
+#### [Class][1]
+* Damage-dealer
+#### [Attack Types][2]
+* Physical, Wind
+#### [Offence][3]
+* Medium Ranged Single Target Attacks, self-buff for additional speed
+#### [Defense][4]
+* Light armor that prevents very little damage
+#### [Speed][5]
+* Extremely Fast
+
+### 2. The Sniper
+> The Sniper deals more damage to enemy that are far away from her with average fast attacks. She has no armor to protect herself from damage, which makes her a very vulnerable target. She can use the element of lightning to make her bullets have a higher impact to inflict more damage to a target.
+#### [Class][1]
+* Damage-dealer
+#### [Attack Types][2]
+* Physical, Lightning
+#### [Offence][3]
+* Long Range Single Target High Damage Attacks, self-buff for additional damage
+#### [Defense][4]
+* No armor, which makes her very vulnerable
+#### [Speed][5]
+* Average + First Strike
+
+### 3. The Maniac
+> The Maniac shoots with highly explosive ammunition, which are enchanted by the element of fire, to inflict damage to medium ranged enemies as an area of effect attack. The Maniac has no armor and is very vulnerable.
+#### [Class][1]
+* Damage-dealer
+#### [Attack Types][2]
+* Physical, Fire
+#### [Offence][3]
+* Medium Range Area Of Effect Attacks
+#### [Defense][4]
+* No armor, very vulnerable
+#### [Speed][5]
+* Fast
+
+![Markswoman Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576132329275403/Gunwoman_Prototype_04.12.18.gif)
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
@@ -116,6 +158,7 @@ The Knight has a good mixture of durability and damage output in combat, but is 
 ## **The Golem**
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
+***
 
 [1]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Classes
 [2]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Attack-Types
