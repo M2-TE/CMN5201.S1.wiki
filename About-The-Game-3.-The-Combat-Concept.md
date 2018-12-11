@@ -18,7 +18,7 @@ Each playable Character has a class, that define their main purpose in every com
 ### 4. Enchanter
 > The Enchanter class can be divided in two different type of Enchanters. There is the offensive Enchanter and the defensive Enchanter. The offensives job is to debuff the enemies and make them weaker, while the defensives job is to buff allies to make them stronger.
 ### 5. Multi-Class
-> Multi-Class Characters don't fit into one of the four other Classes. They can fulfill more then one of the Classes jobs and have abilities that fit in more then one Class.
+> Multi-Class Characters don't fit into one of the four other classes. They can fulfill more then one of the classes jobs and have abilities that fit in more then one class.
 ***
 
 ## Attack Types
