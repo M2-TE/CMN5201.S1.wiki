@@ -1,7 +1,7 @@
 # The Characters
 * **[The Mage](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-mage)**
 * **[The Knight](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-knight)**
-* **[The Bounty Hunter](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-bounty-hunter)**
+* **[The Markswoman](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-markswoman)**
 * **[The Priest](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-priest)**
 * **[The Undead](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-undead)**
 * **[The Golem](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-golem)**
@@ -52,6 +52,7 @@ There are three main types of ability concept, that define what type of magic th
 * Slow
 
 ![Mage Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576157071474699/Mage_Prototype_04.12.18.gif)
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Knight**
 The Knight has a good mixture of durability and damage output in combat, but is very slow in his actions, because of his heavy armor. There are three different types of the knight, that define whether his abilities are for protecting himself and allies or deal short range damage.
@@ -96,8 +97,9 @@ The Knight has a good mixture of durability and damage output in combat, but is 
 * Extremely Slow + First Strike
 
 ![Knight Showcase](https://cdn.discordapp.com/attachments/405778543767846937/519576153103663104/Knight_Prototype_04.12.18.gif)
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
-## **The Bounty Hunter**
+## **The Markswoman**
 
 ***
 ## **The Priest**
