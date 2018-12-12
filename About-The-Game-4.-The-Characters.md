@@ -250,6 +250,13 @@ The Golem is a very durable character with high health, but slow attacks. There 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 
+<object data="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf">Download PDF</a>.</p>
+    </embed>
+</object>
+
+
 [1]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Classes
 [2]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Attack-Types
 [4]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Defense-Values
