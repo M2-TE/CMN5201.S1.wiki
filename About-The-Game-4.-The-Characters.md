@@ -140,7 +140,7 @@ There are three different types of the Markswoman, which purpose is dealing high
 #### [Offence][3]
 * Medium Range Area Of Effect Attacks
 #### [Defense][4]
-* No armor, very vulnerable
+* No armor, which makes her very vulnerable
 #### [Speed][5]
 * Fast
 
@@ -149,22 +149,54 @@ There are three different types of the Markswoman, which purpose is dealing high
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Clergyman**
-BLA BLA BLA
+The Clergyman uses his divine powers to support the group. There are three main differences between the clergyman types. All of them have the ability to heal, but one can only heal over time, the other can heal one person at a time and the third can heal multiple members.
 
 ### 1. The Cleric
+> The Cleric has the ability to resurrect allies and take control over the dead. He has area of effect healing for his allies, but is unable to heal himself. He wears light armor and is not very durable. If this character dies in battle he'll resurrect himself afterwards in exchange for some experience.
+#### [Class][1]
+* Healer
+#### [Attack Types][2]
+* Light, Darkness, Water
+#### [Offence][3]
+* Long Range Single Target Over Time Damage Effects
+#### [Defense][4]
+* Light armor, get's resurrected after the battle if he dies, but looses some experience
+#### [Speed][5]
+* Average
 
 ### 2. The Priest
+> The Priest has very strong single target healing abilities and medium weighted armor to protect himself from small amounts of damage. He has short range single target damage, which slow the enemies speed.
+#### [Class][1]
+* Healer
+#### [Attack Types][2]
+* Physical, Light, Wind
+#### [Offence][3]
+* Short Range Single Target Damage, slowing the enemy speed
+#### [Defense][4]
+* Single Target Healing, medium weighted armor, which make him a little more durable
+#### [Speed][5]
+* Fast
 
 ### 3. The Bishop
-
+> The Bishop can strengthen allies with his blessings and has area of effect healing abilities. He has light armor and only does small amounts of damage to long ranged enemies in an area.
+#### [Class][1]
+* Multi-Class (Healer and Enchanter)
+#### [Attack Types][2]
+* Psychic, Light
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
+#### [Offence][3]
+* Long Ranged Area Of Effect Abilities, for damage and debuffing
+#### [Defense][4]
+* Area of Effect Healing and light armor, to prevent small amounts of damage.
+#### [Speed][5]
+* Slow
+
 ***
 ## **The Undead**
 The Undead not only has three different classes, but also three very different fighting styles. He is probably the most versatile of all the other characters.
 
 ### 1. The Skelemancer
->The Skelemancer is a Multi-Class character, that can resurrect it's allies and enchant them, while debuffing the enemies with his staff.
-He has medium weighted armor, to soak up small amounts of damage.
+>The Skelemancer is a Multi-Class character, that can resurrect it's allies and enchant them, while debuffing the enemies with his staff. He has medium weighted armor, to soak up small amounts of damage.
 #### [Class][1]
 * Multi-Class (Healer and Enchanter)
 #### [Attack Types][2]
