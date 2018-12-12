@@ -183,7 +183,6 @@ The Clergyman uses his divine powers to support the group. There are three main 
 * Multi-Class (Healer and Enchanter)
 #### [Attack Types][2]
 * Psychic, Light
-[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 #### [Offence][3]
 * Long Ranged Area Of Effect Abilities, for damage and debuffing
 #### [Defense][4]
@@ -191,6 +190,7 @@ The Clergyman uses his divine powers to support the group. There are three main 
 #### [Speed][5]
 * Slow
 
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 ***
 ## **The Undead**
 The Undead not only has three different classes, but also three very different fighting styles. He is probably the most versatile of all the other characters.
