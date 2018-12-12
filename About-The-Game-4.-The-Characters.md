@@ -178,7 +178,7 @@ The Clergyman uses his divine powers to support the group. There are three main 
 * Fast
 
 ### 3. The Bishop
-> The Bishop can strengthen allies with his blessings and has area of effect healing abilities. He has light armor and only does small amounts of damage to long ranged enemies in an area.
+> The Bishop can strengthen allies with his blessings and has area of effect healing abilities that heal over time. He has light armor and only does small amounts of damage to long ranged enemies in an area.
 #### [Class][1]
 * Multi-Class (Healer and Enchanter)
 #### [Attack Types][2]
@@ -187,7 +187,7 @@ The Clergyman uses his divine powers to support the group. There are three main 
 #### [Offence][3]
 * Long Ranged Area Of Effect Abilities, for damage and debuffing
 #### [Defense][4]
-* Area of Effect Healing and light armor, to prevent small amounts of damage.
+* Area Of Effect Healing Over Time and light armor, to prevent small amounts of damage
 #### [Speed][5]
 * Slow
 
