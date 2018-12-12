@@ -252,11 +252,13 @@ The Golem is a very durable character with high health, but slow attacks. There 
 ## **Balancing Sheet**
 <object data="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf" type="application/pdf" width="700px" height="700px">
     <embed src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf">
-        <p>There was an error displaying the Balancing Sheet PDF. Please download the PDF or Visit the Google Docs to view it: <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf">Download PDF</a>. [Visite Docs](https://docs.google.com/spreadsheets/d/1Z9zyUZd_LqgmMxeKmLSe2U7V3-rHrm8NO7Tz_GJQMNQ/edit?usp=sharing)</p>
+        <p>There was an error displaying the Balancing Sheet PDF. Please download the PDF or Visit the Google Docs to view it: <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEys0adtaefIYrFj1t7f5xLhjGmrgFpF4i0Yr3CaBW8PxLQsHvyuimh3WZFCqlKJMRzHD9HdA2oKo5/pub?gid=0&single=true&output=pdf">Download PDF</a>.</p>
     </embed>
 </object>
-
+[Visite Docs](https://docs.google.com/spreadsheets/d/1Z9zyUZd_LqgmMxeKmLSe2U7V3-rHrm8NO7Tz_GJQMNQ/edit?usp=sharing)
 ***
+[UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
+
 [1]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Classes
 [2]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Attack-Types
 [4]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Defense-Values
