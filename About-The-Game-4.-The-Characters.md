@@ -6,7 +6,7 @@
 * **[The Undead](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-undead)**
 * **[The Golem](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#the-golem)**
 
-**[Balancing Sheet](https://docs.google.com/spreadsheets/d/1Z9zyUZd_LqgmMxeKmLSe2U7V3-rHrm8NO7Tz_GJQMNQ/edit?usp=sharing)**
+* **[Balancing Sheet](https://docs.google.com/spreadsheets/d/1Z9zyUZd_LqgmMxeKmLSe2U7V3-rHrm8NO7Tz_GJQMNQ/edit?usp=sharing)**
 ***
 
 ## **The Mage**
