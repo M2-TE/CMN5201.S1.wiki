@@ -293,6 +293,8 @@ The Golem is a very durable character with high health, but slow attacks. There 
 
 [UP](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-4.-The-Characters#The-Characters)
 
+[About The Game](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game)
+
 [1]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Classes
 [2]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Attack-Types
 [4]:https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Defense-Values
