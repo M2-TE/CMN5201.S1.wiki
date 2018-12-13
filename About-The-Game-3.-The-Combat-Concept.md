@@ -109,6 +109,7 @@ Since there are four positions for enemies to be in, they can have a range from 
 
 [Visite Docs](https://docs.google.com/spreadsheets/d/1Z9zyUZd_LqgmMxeKmLSe2U7V3-rHrm8NO7Tz_GJQMNQ/edit?usp=sharing).
 
+***
 [Up](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#The-Combat-Concept)
 
 [ [About The Game](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game) ]
