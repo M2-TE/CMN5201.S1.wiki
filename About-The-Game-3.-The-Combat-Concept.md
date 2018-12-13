@@ -4,6 +4,7 @@
 * **[Defense Values](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Defense-Values)**
 * **[Speed Values](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Speed-Values)**
 * **[Range Values](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Range-Values)**
+* **[Ability Concepts](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#Ability-Concepts)**
 
 ***
 ## Classes
@@ -97,5 +98,10 @@ Since there are four positions for enemies to be in, they can have a range from 
 | Short Range   | The First        |
 | Medium Range  | Up to the Third  |
 | Long Range    | All              |
+
 ***
+## Ability Concepts
+
+
+
 [Up](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game-3.-The-Combat-Concept#The-Combat-Concept)
