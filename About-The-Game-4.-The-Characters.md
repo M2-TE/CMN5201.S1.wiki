@@ -22,7 +22,7 @@ There are three main types of ability concept, that define what type of magic th
 #### [Offence][3]:
 * Area Of Effect Spells with short to medium range, Self Strengthening Abilities
 #### [Defense][4]:
-* Light armor, with little resistance and low toughness
+* no armor, with little resistance and low toughness
 #### [Speed][5]:
 * Fast
 
@@ -35,12 +35,12 @@ There are three main types of ability concept, that define what type of magic th
 #### [Offence][3]:
 * Long Range Single Target Spells, Medium Range Single Target Debuffs
 #### [Defense][4]:
-* Light armor, with little resistance and low toughness
+* no armor, with little resistance and low toughness
 #### [Speed][5]:
 * Average
 
 ### 3. The Clairvoyant
-> The Clairvoyant specializes in short to medium range area of effect Debuffs and Self-buff abilities. He gets very little defense through his armor, but can endure a lot of damage through resistances gained through the self buffing. This type of enchanter might compensate for lacking a Tank in your combat team.
+> The Clairvoyant specializes in short to medium range area of effect Debuffs and Self-buff abilities. He gets no defense through his armor, but can endure a lot of damage through resistances gained by self buffing effects. This type of enchanter might compensate for the lack of a Tank in your combat team.
 #### [Class][1]:
 * Enchanter
 #### [Attack Types][2]:
@@ -48,7 +48,7 @@ There are three main types of ability concept, that define what type of magic th
 #### [Offence][3]:
 * Area Of Effect Debuffs with low to medium range
 #### [Defense][4]:
-* Light armor, with little resistance and Self-buff to gain toughness
+* No armor, with little resistance and Self-buff to gain toughness
 #### [Speed][5]:
 * Slow
 
