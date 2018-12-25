@@ -46,4 +46,4 @@ In Arbeit:
 ***
 [Previous](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW48.2018)
 [Home](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports)
-[Next](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW50+51.2018)
+[Next](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW50_51.2018)
