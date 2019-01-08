@@ -22,7 +22,7 @@ Jan hat sich um Shading und Lichteffekte, sowie um kleine Verbesserungen im Comb
 
 Yannick hat sich zudem an erstellen von Content, wie Beschreibungen der Fähigkeiten und Charaktere gemacht, sowie um das Erstellen eines Inventory Systems mit equipable und consumable Items.
 
-## Item Data Containers
+## Item Data Containers:
 
 ![Consumables Showcase](https://cdn.discordapp.com/attachments/519611832403755040/527605469942906881/Items.PNG)
 ![Equipable Showcase](https://cdn.discordapp.com/attachments/519611832403755040/530427085638991873/WeaponContainer.PNG)
