@@ -8,7 +8,7 @@ Jan hat den Assetmanager nochmals umgeschrieben und um einige Funktionalitäten 
 
 Yannick hat das Inventar und die Items komplett neu geschrieben, welche unter Verwendung der neuen Funktionalitäten des Assetmanagers deutlich besser Performance haben und übersichtlicher sind. Außerdem hat er das Inventar vom Charakter-Inspektor getrennt, damit sie unabhängig von einander benutzt werden können.
 
-Lasse hat sich unterdessen darum gekümmert, dass wir am Montag der nächsten Woche für unsere Betapräsentation ein vorzeigbaren Prototypen mit allen bis dahin funktionierenden Features haben.
+Lasse hat sich unterdessen darum gekümmert, dass wir am Montag der übernächsten Woche für unsere Betapräsentation ein vorzeigbaren Prototypen mit allen bis dahin funktionierenden Features haben.
 
 Zusätzlich haben wir alle unbenutzten Assets aus dem Projekt entfernt, um die Größe des Projektes zu mindern und um unsere Ordnerstruktur im Projekt übersichtlich zu halten.
 
