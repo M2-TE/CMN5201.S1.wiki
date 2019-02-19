@@ -1,4 +1,4 @@
-# Produktions Logbuch - < name of project >
+# Produktions Logbuch - Realm of Dawn
 ***
 ## Inhalt
 
