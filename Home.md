@@ -1,4 +1,4 @@
-> Welcome to our wiki for the Project CMN5201.S1.
+> Welcome to our wiki for the Project CMN5201.S1. - Real of Dawn
 
 # Content
 ## 1. [About The Game](https://github.com/Model2TypeE/CMN5201.S1/wiki/About-The-Game)
