@@ -3,6 +3,7 @@
 ## Kalenderwoche 06
 
 In dieser Woche haben wir an den Verbesserungsvorschlägen aus der Beta-Vorstellung gearbeitet und einiges am Konzept des Spieles verändert. Es ist sehr viel im Hintergrund und im Framework verändert worden, weswegen weniger Bilder zusehen sind als gewöhnlich, wenn viel in der Woche gearbeitet wurde.
+
 Jan hat ein neues Gameplay-Element programmiert, welches den vorher geplanten Jump-and-Run-Teil ersetzt.
 Das bewegen durch den Dungeon wird nun durch eine Karte mit zufällig generierten Knotenpunkten gehandhabt, welche jeweils einen Raum repräsentieren. Am Ende jedes Raumes erscheint diese Karte und erfordert die Auswahl des Spielers eines anliegenden Knotenpunktes.
 Jan hat zusätzlich in dieser Woche eine sichtbare Markierung für den am Charakter im Combat, der gerade dran ist hinzugefügt.
