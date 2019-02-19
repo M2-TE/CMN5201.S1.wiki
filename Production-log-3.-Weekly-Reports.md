@@ -14,5 +14,5 @@
 * [KW 04](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW04.2019)
 * [KW 05](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW05.2019)
 * [KW 06](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW06.2019)
-* [KW 07](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW07.2019)
-* [KW 08](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW08.2019)
+* [KW 07](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW07_08.2019)
+* [KW 08](https://github.com/Model2TypeE/CMN5201.S1/wiki/Production-log-3.-Weekly-Reports-KW07_08.2019)
